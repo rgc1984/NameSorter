@@ -119,6 +119,7 @@ NameSorter/
 ├── NameSorter.Tests/
 │   └── NameSorter.Tests.csproj
 │   └── FileHelperTests.cs
+│   └── NameSorterApplicationTests.cs
 │   └── SortHelperTests.cs
 ├── NameSorter.slnx
 └── README.md
