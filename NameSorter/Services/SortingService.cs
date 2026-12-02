@@ -1,4 +1,6 @@
-﻿namespace NameSorter.Services
+﻿using NameSorter.Interfaces;
+
+namespace NameSorter.Services
 {
     /// <summary>
     /// Sort helper class.

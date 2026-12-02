@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.Configuration;
 using NameSorter;
 using NameSorter.Configuration;
+using NameSorter.Interfaces;
 using NameSorter.Services;
 
 // Load configuration from appsettings.json

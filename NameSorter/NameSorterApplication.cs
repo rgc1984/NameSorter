@@ -1,5 +1,5 @@
 ﻿using NameSorter.Configuration;
-using NameSorter.Services;
+using NameSorter.Interfaces;
 
 namespace NameSorter
 {

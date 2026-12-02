@@ -1,4 +1,5 @@
-﻿using NameSorter.Services;
+﻿using NameSorter.Interfaces;
+using NameSorter.Services;
 
 namespace NameSorter.Tests
 {

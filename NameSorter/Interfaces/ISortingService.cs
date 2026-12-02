@@ -1,4 +1,4 @@
-﻿namespace NameSorter.Services
+﻿namespace NameSorter.Interfaces
 {
     /// <summary>
     /// Sorting service interface.

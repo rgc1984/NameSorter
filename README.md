@@ -109,6 +109,7 @@ NameSorter/
 │   ├── Files/
 │   │   └── Input/
 │   │   └── Working/
+│   ├── Interfaces/
 │   ├── Services/
 │   ├── appsettings.json
 │   ├── NameSorter.csproj
