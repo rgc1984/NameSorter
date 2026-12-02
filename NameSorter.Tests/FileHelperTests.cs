@@ -1,9 +1,11 @@
-﻿using NameSorter.Helpers;
+﻿using NameSorter.Services;
 
 namespace NameSorter.Tests
 {
     public class FileHelperTests
     {
+        private readonly IFileService fileService = new FileService();
+
         [Fact]
         public void ConvertLinesToList_ReturnsAllFileLines()
         {
@@ -16,7 +18,7 @@ namespace NameSorter.Tests
                     filePath,
                     ["John Smith", "Alice Brown"]);
 
-                List<string> result = FileHelper.ConvertLinesToList(filePath);
+                var result = fileService.ConvertLinesToList(filePath);
 
                 Assert.Equal(
                     ["John Smith", "Alice Brown"],
@@ -37,7 +39,7 @@ namespace NameSorter.Tests
                 "missing.txt");
 
             Assert.Throws<FileNotFoundException>(
-                () => FileHelper.ConvertLinesToList(filePath));
+                () => fileService.ConvertLinesToList(filePath));
         }
 
         [Fact]
@@ -59,7 +61,7 @@ namespace NameSorter.Tests
                     "John Smith"
                 ];
 
-                FileHelper.WriteListToFile(filePath, names);
+                fileService.WriteListToFile(filePath, names);
 
                 Assert.True(File.Exists(filePath));
                 Assert.Equal(names, File.ReadAllLines(filePath));

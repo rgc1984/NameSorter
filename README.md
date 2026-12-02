@@ -15,7 +15,7 @@ NameSorter is a .NET 10 console application.
 ## Clone the Repository
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/rgc1984/NameSorter.git
 cd NameSorter
 ```
 
@@ -105,14 +105,20 @@ dotnet test
 ```text
 NameSorter/
 ├── NameSorter/
+│   ├── Configuration/
 │   ├── Files/
 │   │   └── Input/
-│   ├── Helpers/
+│   │   └── Working/
+│   ├── Services/
 │   ├── appsettings.json
 │   ├── NameSorter.csproj
+│   └── Main.cs
+│   └── NameSorterApplication.cs
 │   └── Program.cs
 ├── NameSorter.Tests/
 │   └── NameSorter.Tests.csproj
+│   └── FileHelperTests.cs
+│   └── SortHelperTests.cs
 ├── NameSorter.slnx
 └── README.md
 ```

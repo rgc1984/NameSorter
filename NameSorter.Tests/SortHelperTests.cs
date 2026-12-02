@@ -1,9 +1,11 @@
-﻿using NameSorter.Helpers;
+﻿using NameSorter.Services;
 
 namespace NameSorter.Tests
 {
     public class SortHelperTests
     {
+        private readonly ISortingService sortingService = new SortingService();
+
         [Fact]
         public void SortNames_SortsByLastNameThenGivenName()
         {
@@ -18,7 +20,7 @@ namespace NameSorter.Tests
                 "John Paul Smith",
             ];
 
-            List<string> result = SortHelper.SortNames(names);
+            var result = sortingService.SortNames(names);
 
             Assert.Equal(
                 [
@@ -43,10 +45,27 @@ namespace NameSorter.Tests
                 "John Paul Anderson"                
             ];
 
-            List<string> result = SortHelper.SortNames(names);
+            var result = sortingService.SortNames(names);
 
             Assert.Equal(
                 ["John Paul Anderson", "John Paul Smith", "John Paul Twist"],
+                result);
+        }
+
+        [Fact]
+        public void SortNames_SortsWhenNamesAreRepeated()
+        {
+            List<string> names =
+            [
+                "John Paul Smith",
+                "John Paul Smith",
+                "John Paul Anderson"
+            ];
+
+            var result = sortingService.SortNames(names);
+
+            Assert.Equal(
+                ["John Paul Anderson", "John Paul Smith", "John Paul Smith"],
                 result);
         }
 
@@ -59,7 +78,7 @@ namespace NameSorter.Tests
             ];
 
             ArgumentException exception = Assert.Throws<ArgumentException>(
-                () => SortHelper.SortNames(names));
+                () => sortingService.SortNames(names));
 
             Assert.Contains(
                 "at least one given name and one surname",
@@ -77,14 +96,14 @@ namespace NameSorter.Tests
             ];
 
             Assert.Throws<ArgumentException>(
-                () => SortHelper.SortNames(names));
+                () => sortingService.SortNames(names));
         }
 
         [Fact]
         public void SortNames_ThrowsWhenNamesIsNull()
         {
             Assert.Throws<ArgumentNullException>(
-                () => SortHelper.SortNames(null!));
+                () => sortingService.SortNames(null!));
         }
 
         [Fact]
@@ -98,7 +117,7 @@ namespace NameSorter.Tests
             ];
 
             Assert.Throws<ArgumentException>(
-                () => SortHelper.SortNames(names));
+                () => sortingService.SortNames(names));
         }
     }
 }
