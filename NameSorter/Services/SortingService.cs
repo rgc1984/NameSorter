@@ -35,7 +35,7 @@ namespace NameSorter.Services
         /// <summary>
         /// Parses and validates a name. 
         /// A name is considered valid if it is not null, empty, or whitespace and contains 
-        /// at least one given name and one surname.
+        /// at least one given name and one last name.
         /// </summary>
         /// <param name="name">Name to validate.</param>
         /// <returns>Full name and a string array of each of its parts.</returns>
@@ -57,7 +57,7 @@ namespace NameSorter.Services
             if (parts.Length < 2)
             {
                 throw new ArgumentException(
-                    $"The name '{name}' must contain at least one given name and one surname.",
+                    $"The name '{name}' must contain at least one given name and one last name.",
                     nameof(name));
             }
 

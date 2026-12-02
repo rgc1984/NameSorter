@@ -82,7 +82,7 @@ namespace NameSorter.Tests
                 () => sortingService.SortNames(names));
 
             Assert.Contains(
-                "at least one given name and one surname",
+                "at least one given name and one last name",
                 exception.Message);
         }
 

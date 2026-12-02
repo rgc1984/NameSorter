@@ -3,7 +3,7 @@
 NameSorter is a .NET 10 console application.
 
 - Reads a list of names from a file.
-- Sorts them by surname and then by given name.
+- Sorts them by last name and then by given name.
 - Writes the sorted names to an output file.
 
 ## Requirements
@@ -63,7 +63,7 @@ A custom input file can be supplied as a command-line argument:
 .\publish\NameSorter.exe C:\path\to\names.txt
 ```
 
-Each line in the input file must contain at least one given name and one surname.
+Each line in the input file must contain at least one given name and one last name.
 
 Example:
 
@@ -74,7 +74,7 @@ Adonis Julius Archer
 
 Names are sorted by:
 
-1. Surname
+1. Last name
 2. Given name or names
 
 ## Configuration
