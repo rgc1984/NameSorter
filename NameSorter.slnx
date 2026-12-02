@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="NameSorter.Tests/NameSorter.Tests.csproj" Id="0704eaf1-c296-453d-86bd-fa920b2ebd26" />
+  <Project Path="NameSorter/NameSorter.csproj" />
+</Solution>
